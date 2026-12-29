@@ -1,3 +1,5 @@
+Last updated: 2026-12-27
+
 # مكتبة fractionalcover3 للغة APL
 
 مكتبة fractionalcover3 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `fractionalcover3`.
